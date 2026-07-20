@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi 👋 I'm Aidar Miftakhov
 
-<!--
-**Aidarro14/Aidarro14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Junior C# / .NET Developer
 
-Here are some ideas to get you started:
+Motivated Junior .NET Developer passionate about backend development with ASP.NET Core and C#.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 Tech Stack
+
+- C#
+- .NET
+- ASP.NET Core
+- Entity Framework Core
+- WinForms
+- MySQL
+- SQL
+- REST API
+- LINQ
+- Git
+- HTML
+- CSS
+- Bootstrap
+
+---
+
+### 🚀 Current Goals
+
+- Build production-ready ASP.NET Core applications
+- Learn Docker
+- Learn Azure
+- Improve backend development skills
+
+---
+
+### 📂 Featured Project
+
+**Car Recycling Management System**
+
+A full-stack application for managing vehicle recycling requests built with ASP.NET Core, Entity Framework Core, MySQL and WinForms.
+
+---
+
+### 📫 Contact
+
+Email: **aidarro14@gmail.com**
+
+Telegram: **@Aidar_ro**
